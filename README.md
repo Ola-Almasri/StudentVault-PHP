@@ -44,3 +44,38 @@ Notes
 This project was created for educational purposes to demonstrate basic PHP CRUD
 operations and Docker usage.
 
+# StudentVault – PHP Web Application
+
+StudentVault is a PHP-based web application designed to demonstrate containerized deployment and secure public access using modern DevOps tools.
+
+## Technologies Used
+- PHP 8
+- Apache Web Server
+- Docker
+- Cloudflare Tunnel
+
+## Local Deployment Using Docker
+
+### 1. Build the Docker Image
+```bash
+docker build -t studentvault-php .
+
+### 2. Run the Docker Container
+docker run -p 8080:80 studentvault-php
+
+After running the container, the application will be available at:
+http://localhost:8080
+
+To expose the local Dockerized application to the internet without using a traditional hosting server or VPS, Cloudflare Tunnel was used.
+
+Run Cloudflare Tunnel : cloudflared tunnel --url http://localhost:8080
+
+This command generates a secure public URL that forwards external traffic to the local application through an encrypted tunnel.
+
+Summary
+
+This setup demonstrates how modern containerization and tunneling technologies can be used to deploy and share web applications efficiently and securely without the need for complex infrastructure.
+
+
+
+
