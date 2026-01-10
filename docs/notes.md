@@ -41,3 +41,12 @@ Docker is used to:
 ## Author
 Name: Ola Almasri  
 Student ID: 220221211
+
+
+
+## Notes
+
+- This project was developed as part of a university assignment.
+- It demonstrates a basic PHP CRUD application running inside a Docker container.
+- Docker was used to ensure a consistent and reproducible runtime environment.
+- Cloudflare Tunnel was utilized to expose the local application securely for testing purposes.
